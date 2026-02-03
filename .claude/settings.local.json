@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(pnpm install)",
+      "Bash(pnpm run dev)",
+      "Bash(winget install:*)",
+      "Bash(rustc:*)",
+      "Bash(cargo:*)",
+      "Bash(curl:*)",
+      "Bash(powershell -Command \"Copy-Item ''E:\\\\Y\\\\Y2\\\\Project_try\\\\trytwo\\\\src-tauri\\\\icons\\\\32x32.png'' ''E:\\\\Y\\\\Y2\\\\Project_try\\\\trytwo\\\\src-tauri\\\\icons\\\\icon.ico''; Copy-Item ''E:\\\\Y\\\\Y2\\\\Project_try\\\\trytwo\\\\src-tauri\\\\icons\\\\32x32.png'' ''E:\\\\Y\\\\Y2\\\\Project_try\\\\trytwo\\\\src-tauri\\\\icons\\\\icon.icns''\")",
+      "Bash(powershell:*)",
+      "Bash(python:*)",
+      "Bash(if exist:*)",
+      "Bash(pnpm build)",
+      "Bash(npx knip)",
+      "Bash(npx depcheck)",
+      "Bash(npx ts-prune)",
+      "Bash(npx knip:*)",
+      "Bash(git init)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git config:*)"
+    ]
+  }
+}
